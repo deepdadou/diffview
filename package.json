@@ -1,0 +1,19 @@
+{
+  "name": "@mazhu/diffview",
+  "version": "1.0.0",
+  "description": "A Node.js CLI tool for visual diffing of files, directories, and patches",
+  "bin": {
+    "diffview": "src/index.js"
+  },
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node src/index.js"
+  },
+  "keywords": ["diff", "cli", "directory", "patch", "visual"],
+  "author": "Mazhu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
